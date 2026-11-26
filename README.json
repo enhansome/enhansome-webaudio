@@ -21,7 +21,7 @@
                 "open_issues": 53,
                 "owner": "Tonejs",
                 "repo": "Tone.js",
-                "stars": 14956,
+                "stars": 14964,
                 "topics": [
                   "javascript",
                   "music",
@@ -50,7 +50,7 @@
                 "open_issues": 7,
                 "owner": "GoogleChrome",
                 "repo": "omnitone",
-                "stars": 918,
+                "stars": 920,
                 "topics": [
                   "ambisonics",
                   "hrtf",
@@ -72,8 +72,8 @@
                 "id": 823563404,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-11-25T14:41:52Z",
-                "open_issues": 29,
+                "last_commit": "2026-11-26T12:21:25Z",
+                "open_issues": 26,
                 "owner": "software-mansion",
                 "repo": "react-native-audio-api",
                 "stars": 864,
@@ -168,7 +168,7 @@
                 "open_issues": 419,
                 "owner": "goldfire",
                 "repo": "howler.js",
-                "stars": 25457,
+                "stars": 25461,
                 "topics": [
                   "audio",
                   "audio-library",
@@ -198,7 +198,7 @@
                 "open_issues": 9,
                 "owner": "katspaugh",
                 "repo": "wavesurfer.js",
-                "stars": 10481,
+                "stars": 10483,
                 "topics": [
                   "audio",
                   "javascript",
@@ -369,7 +369,7 @@
                 "open_issues": 9,
                 "owner": "benji6",
                 "repo": "virtual-audio-graph",
-                "stars": 370,
+                "stars": 369,
                 "topics": [
                   "audio",
                   "audio-worklet",
@@ -909,11 +909,11 @@
                 "id": 8150190,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-25T07:40:05Z",
-                "open_issues": 133,
+                "last_commit": "2026-11-26T07:18:18Z",
+                "open_issues": 135,
                 "owner": "naomiaro",
                 "repo": "waveform-playlist",
-                "stars": 1696,
+                "stars": 1697,
                 "topics": [
                   "annotations",
                   "audio",
@@ -1511,7 +1511,7 @@
             "open_issues": 78,
             "owner": "alemangui",
             "repo": "pizzicato",
-            "stars": 1709,
+            "stars": 1710,
             "topics": [
               "audio",
               "effects",
@@ -2068,7 +2068,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-25T17:54:56.379Z",
+    "last_updated": "2026-11-26T17:39:42.919Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome WebAudio packages and resources.",
@@ -2077,7 +2077,7 @@
       "language": null,
       "license": null,
       "last_commit": "2026-10-26T08:37:45Z",
-      "open_issues": 41,
+      "open_issues": 45,
       "owner": "notthetup",
       "repo": "awesome-webaudio",
       "stars": 1407,

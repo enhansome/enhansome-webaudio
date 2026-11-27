@@ -21,7 +21,7 @@
                 "open_issues": 53,
                 "owner": "Tonejs",
                 "repo": "Tone.js",
-                "stars": 14964,
+                "stars": 14970,
                 "topics": [
                   "javascript",
                   "music",
@@ -72,8 +72,8 @@
                 "id": 823563404,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-11-26T12:21:25Z",
-                "open_issues": 26,
+                "last_commit": "2026-11-27T14:20:52Z",
+                "open_issues": 27,
                 "owner": "software-mansion",
                 "repo": "react-native-audio-api",
                 "stars": 864,
@@ -168,7 +168,7 @@
                 "open_issues": 419,
                 "owner": "goldfire",
                 "repo": "howler.js",
-                "stars": 25461,
+                "stars": 25465,
                 "topics": [
                   "audio",
                   "audio-library",
@@ -909,8 +909,8 @@
                 "id": 8150190,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-26T07:18:18Z",
-                "open_issues": 135,
+                "last_commit": "2026-11-27T07:29:34Z",
+                "open_issues": 133,
                 "owner": "naomiaro",
                 "repo": "waveform-playlist",
                 "stars": 1697,
@@ -950,7 +950,7 @@
                 "open_issues": 32,
                 "owner": "steffest",
                 "repo": "BassoonTracker",
-                "stars": 1173,
+                "stars": 1174,
                 "topics": [
                   "amiga",
                   "fasttracker",
@@ -2068,7 +2068,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-26T17:39:42.919Z",
+    "last_updated": "2026-11-27T17:23:56.490Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome WebAudio packages and resources.",
@@ -2077,10 +2077,10 @@
       "language": null,
       "license": null,
       "last_commit": "2026-10-26T08:37:45Z",
-      "open_issues": 45,
+      "open_issues": 46,
       "owner": "notthetup",
       "repo": "awesome-webaudio",
-      "stars": 1407,
+      "stars": 1408,
       "topics": [
         "audio",
         "awesome",

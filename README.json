@@ -72,8 +72,8 @@
                 "id": 823563404,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-11-27T14:20:52Z",
-                "open_issues": 27,
+                "last_commit": "2026-11-28T13:14:46Z",
+                "open_issues": 29,
                 "owner": "software-mansion",
                 "repo": "react-native-audio-api",
                 "stars": 864,
@@ -168,7 +168,7 @@
                 "open_issues": 419,
                 "owner": "goldfire",
                 "repo": "howler.js",
-                "stars": 25465,
+                "stars": 25468,
                 "topics": [
                   "audio",
                   "audio-library",
@@ -195,10 +195,10 @@
                 "language": "TypeScript",
                 "license": "BSD-3-Clause",
                 "last_commit": "2026-11-24T13:07:45Z",
-                "open_issues": 9,
+                "open_issues": 11,
                 "owner": "katspaugh",
                 "repo": "wavesurfer.js",
-                "stars": 10483,
+                "stars": 10485,
                 "topics": [
                   "audio",
                   "javascript",
@@ -226,7 +226,7 @@
                 "open_issues": 137,
                 "owner": "magenta",
                 "repo": "magenta-js",
-                "stars": 2135,
+                "stars": 2136,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:23:21.115Z"
@@ -304,7 +304,7 @@
                 "open_issues": 71,
                 "owner": "meyda",
                 "repo": "meyda",
-                "stars": 1673,
+                "stars": 1672,
                 "topics": [
                   "audio-features",
                   "feature-extraction",
@@ -909,11 +909,11 @@
                 "id": 8150190,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-27T07:29:34Z",
-                "open_issues": 133,
+                "last_commit": "2026-11-28T07:20:16Z",
+                "open_issues": 130,
                 "owner": "naomiaro",
                 "repo": "waveform-playlist",
-                "stars": 1697,
+                "stars": 1699,
                 "topics": [
                   "annotations",
                   "audio",
@@ -1579,7 +1579,7 @@
             "open_issues": 42,
             "owner": "higuma",
             "repo": "web-audio-recorder-js",
-            "stars": 793,
+            "stars": 794,
             "topics": []
           },
           "first_seen": "2026-08-28T19:23:21.115Z"
@@ -2068,7 +2068,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T17:23:56.490Z",
+    "last_updated": "2026-11-28T16:06:03.961Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome WebAudio packages and resources.",
@@ -2077,7 +2077,7 @@
       "language": null,
       "license": null,
       "last_commit": "2026-10-26T08:37:45Z",
-      "open_issues": 46,
+      "open_issues": 47,
       "owner": "notthetup",
       "repo": "awesome-webaudio",
       "stars": 1408,

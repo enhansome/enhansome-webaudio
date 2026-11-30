@@ -1,12 +1,12 @@
 # Awesome WebAudio with stars
 
-[![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome#readme) ⭐ 544,816 | 🐛 103 | 📅 2026-09-02
+[![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome#readme) ⭐ 545,434 | 🐛 102 | 📅 2026-09-02
 
 <img src="https://raw.githubusercontent.com/voodootikigod/logo.js/master/webaudio/webaudio-js.png" width="200px" alt="WebAudio">
 
 > A curated list of awesome [WebAudio](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API) [packages](#packages) and [demos](#demos).
 
-Inspired by the [awesome](https://github.com/sindresorhus/awesome) ⭐ 544,816 | 🐛 103 | 📅 2026-09-02 list thing.
+Inspired by the [awesome](https://github.com/sindresorhus/awesome) ⭐ 545,434 | 🐛 102 | 📅 2026-09-02 list thing.
 
 Please raise a [Pull-Request](https://github.com/notthetup/awesome-webaudio/pulls) to add an awesome WebAudio thing to this list.
 
@@ -29,9 +29,9 @@ Please raise a [Pull-Request](https://github.com/notthetup/awesome-webaudio/pull
 
 ### Frameworks
 
-* [Tone.js](https://github.com/Tonejs/Tone.js) ⭐ 14,982 | 🐛 53 | 🌐 TypeScript | 📅 2026-11-20 - A framework for making interactive music in the browser.
-* [Omnitone](https://github.com/GoogleChrome/omnitone) ⭐ 920 | 🐛 7 | 🌐 JavaScript | 📅 2026-10-22 - Ambisonic spatial audio on the web.
-* [React Native Audio API](https://github.com/software-mansion-labs/react-native-audio-api) ⭐ 864 | 🐛 29 | 🌐 C++ | 📅 2026-11-28 - Web Audio API implementation for native apps based on react-native.
+* [Tone.js](https://github.com/Tonejs/Tone.js) ⭐ 14,996 | 🐛 53 | 🌐 TypeScript | 📅 2026-11-20 - A framework for making interactive music in the browser.
+* [Omnitone](https://github.com/GoogleChrome/omnitone) ⭐ 919 | 🐛 7 | 🌐 JavaScript | 📅 2026-10-22 - Ambisonic spatial audio on the web.
+* [React Native Audio API](https://github.com/software-mansion-labs/react-native-audio-api) ⭐ 864 | 🐛 28 | 🌐 C++ | 📅 2026-11-30 - Web Audio API implementation for native apps based on react-native.
 * [Bap](https://github.com/adamrenklint/bap) ⚠️ Archived - A toolkit for making beats and composing sequences, inspired by the classic MPC60/2000.
 * [Mach1Spatial](https://github.com/Mach1Studios/m1-sdk) ⭐ 66 | 🐛 1 | 🌐 C | 📅 2026-08-16 - Vector based panning spatial audio on the web.
 * [Elementary](https://www.elementary.audio/) – Declarative, functional framework for writing audio software on the web or for native apps
@@ -39,15 +39,16 @@ Please raise a [Pull-Request](https://github.com/notthetup/awesome-webaudio/pull
 
 ### Libraries
 
-* [Howler.js](https://github.com/goldfire/howler.js) ⭐ 25,470 | 🐛 419 | 🌐 JavaScript | 📅 2025-11-23 - A comprehensive library with a fallback to HTML5 Audio.
-* [Wavesurfer.js](https://github.com/katspaugh/wavesurfer.js) ⭐ 10,486 | 🐛 11 | 🌐 TypeScript | 📅 2026-11-24 - Interactive navigable audio visualization using Web Audio and Canvas.
+* [Howler.js](https://github.com/goldfire/howler.js) ⭐ 25,473 | 🐛 419 | 🌐 JavaScript | 📅 2025-11-23 - A comprehensive library with a fallback to HTML5 Audio.
+* [Wavesurfer.js](https://github.com/katspaugh/wavesurfer.js) ⭐ 10,487 | 🐛 11 | 🌐 TypeScript | 📅 2026-11-24 - Interactive navigable audio visualization using Web Audio and Canvas.
 * [@magenta/music](https://github.com/magenta/magenta-js/tree/master/music) ⭐ 2,135 | 🐛 137 | 🌐 TypeScript | 📅 2026-06-22 - A JavaScript library to use machine learning models and generate music in the browser, by having some neat abstractions over the Webaudio API.
 * [Wad](https://github.com/rserota/wad) ⭐ 1,985 | 🐛 3 | 🌐 JavaScript | 📅 2025-11-06 - Web Audio DAW. Use the Web Audio API for dynamic sound synthesis. It's like jQuery for your ears.
 * [Tuna](https://github.com/Theodeus/tuna) ⭐ 1,834 | 🐛 4 | 🌐 JavaScript | 📅 2026-04-06 - An audio effects library.
-* [Meyda](https://github.com/meyda/meyda) ⭐ 1,672 | 🐛 71 | 🌐 TypeScript | 📅 2024-07-15 - Audio feature extraction library including a variety of widely used audio features.
+* [Meyda](https://github.com/meyda/meyda) ⭐ 1,673 | 🐛 71 | 🌐 TypeScript | 📅 2024-07-15 - Audio feature extraction library including a variety of widely used audio features.
 * [html-midi-player](https://github.com/cifkao/html-midi-player) ⭐ 915 | 🐛 21 | 🌐 TypeScript | 📅 2025-07-06 - HTML elements for easy MIDI playback and visualization, without the need to write any custom JS code, but scriptable and stylable as needed.
 * [virtual-audio-graph](https://github.com/benji6/virtual-audio-graph) ⭐ 369 | 🐛 9 | 🌐 TypeScript | 📅 2026-10-17 - Library for declaratively manipulating the Web Audio API.
 * [Audiojs](https://github.com/audiojs/audio) ⭐ 341 | 🐛 6 | 🌐 JavaScript | 📅 2026-11-23 - An object that enables you to store, read, and write PCM audio data more easily.
+* [realtime-bpm-analyzer](https://github.com/dlepaux/realtime-bpm-analyzer) ⭐ 338 | 🐛 14 | 🌐 TypeScript | 📅 2026-11-30 - BPM detection in an AudioWorklet, live from a microphone or stream, or offline from a file.
 * [Sound.js](https://github.com/kittykatattack/sound.js) ⭐ 317 | 🐛 17 | 🌐 JavaScript | 📅 2024-04-25 - A micro-library to load, play and generate sound effects and music for games and interactive applications.
 * [Circular Audio Wave](https://github.com/kelvinau/circular-audio-wave) ⭐ 283 | 🐛 14 | 🌐 JavaScript | 📅 2024-05-18 - A JS library for audio visualization in circular wave using Web Audio API and ECharts.
 * [waveform-path](https://github.com/jerosoler/waveform-path) ⭐ 135 | 🐛 5 | 🌐 JavaScript | 📅 2024-10-18 - Library to generate waveforms paths in svg.
@@ -62,6 +63,7 @@ Please raise a [Pull-Request](https://github.com/notthetup/awesome-webaudio/pull
 * [Rythm.js](https://okazari.github.io/Rythm.js/) - A javascript library that makes your page dance.
 * [p5.sound](https://p5js.org/reference/#/libraries/p5.sound) - An extension that adds Web Audio functionality to the creative coding library [p5.js](https://p5js.org/).
 * [soundfont-player](https://www.npmjs.com/package/soundfont-player) - A soundfont loader/player to play MIDI sounds using WebAudio API.
+* [DoomFire for wavesurfer.js](https://wavesurfer-doomfire.ebaker.me.uk/) - A wavesurfer.js plugin that runs the PlayStation DOOM fire over a waveform, lit by the audio.
 
 ### Utilities
 
@@ -79,24 +81,32 @@ Please raise a [Pull-Request](https://github.com/notthetup/awesome-webaudio/pull
 
 ### Apps
 
-* [waveform-playlist](https://github.com/naomiaro/waveform-playlist) ⭐ 1,699 | 🐛 135 | 🌐 TypeScript | 📅 2026-11-29 - Multitrack Web Audio editor and player with canvas waveform preview. Set cues, fades and shift multiple tracks in time. Record audio tracks or provide audio annotations. Export your mix to AudioBuffer or WAV! Project inspired by Audacity.
-* [BassoonTracker](https://github.com/steffest/BassoonTracker) ⭐ 1,173 | 🐛 32 | 🌐 JavaScript | 📅 2026-11-16 - MOD/XM Tracker in Javascript.
+* [waveform-playlist](https://github.com/naomiaro/waveform-playlist) ⭐ 1,699 | 🐛 133 | 🌐 TypeScript | 📅 2026-11-30 - Multitrack Web Audio editor and player with canvas waveform preview. Set cues, fades and shift multiple tracks in time. Record audio tracks or provide audio annotations. Export your mix to AudioBuffer or WAV! Project inspired by Audacity.
+* [BassoonTracker](https://github.com/steffest/BassoonTracker) ⭐ 1,172 | 🐛 32 | 🌐 JavaScript | 📅 2026-11-16 - MOD/XM Tracker in Javascript.
 * [LoopDrop App](https://github.com/mmckegg/loop-drop-app) ⭐ 834 | 🐛 69 | 🌐 JavaScript | 📅 2022-12-07 - MIDI looper, modular synth and sampler app built using Web Audio and Web MIDI APIs.
 * [Web Audio Metronome](https://github.com/cwilso/metronome) ⭐ 618 | 🐛 7 | 🌐 JavaScript | 📅 2022-10-07 - metronome app that uses the Web Audio scheduler and setTimeout scheduler
 * [webaudio-tinysynth](https://github.com/g200kg/webaudio-tinysynth) ⭐ 271 | 🐛 6 | 🌐 JavaScript | 📅 2022-12-20 - a small synthesizer written in JavaScript with GM like timbre map.
+* [Toaster](https://toaster.locust.lol) [Github](https://github.com/StopBanning/toaster) ⭐ 176 | 🐛 4 | 🌐 JavaScript | 📅 2026-11-28 - Listens to whatever's playing and writes it out as live Strudel code (kick, hats, bass, chords) with audio-reactive visuals behind it, all in the browser. Also on Windows and macOS.
 * [Binary Synth](https://github.com/MaxAlyokhin/binary-synth) ⭐ 134 | 🐛 0 | 🌐 Vue | 📅 2026-11-15 - A web-synthesizer that generates sound from the binary code of any files.
 * [web-audio-mixer](https://github.com/jamesfiltness/web-audio-mixer) ⭐ 110 | 🐛 2 | 🌐 JavaScript | 📅 2022-12-09 - An audio mixer built using Web Audio.
+* [AudioLens](https://github.com/SimZhou/vscode-audiolens) ⭐ 79 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-24 - VS Code audio viewer with Web Audio playback, per-channel waveforms, spectrograms, and selection analysis.
 * [mod-synth.io](https://github.com/andrevenancio/mod-synth.io) ⭐ 57 | 🐛 2 | 🌐 CoffeeScript | 📅 2022-09-15 - Create your own modular synthesizer, or emulate different synths.
 * [Audio-motion interface](https://github.com/MaxAlyokhin/audio-motion-interface) ⭐ 50 | 🐛 0 | 🌐 JavaScript | 📅 2023-11-04 - A web synthesizer that generates sound using smartphone gestures in the space.
 * [Super Oscillator](https://github.com/lukehorvat/super-oscillator) ⭐ 49 | 🐛 18 | 🌐 TypeScript | 📅 2024-06-09 - An interactive, 3D music synthesizer for the Web.
 * [SoundCycle](https://github.com/scriptify/soundcycle) ⭐ 41 | 🐛 0 | 🌐 JavaScript | 📅 2018-03-06 - A Web Audio based Loopstation for musicians with effects and different looping modes.
 * [jamhub](https://github.com/fletcherist/jamhub) ⭐ 37 | 🐛 19 | 🌐 TypeScript | 📅 2023-01-06 - low-latency remote music collaboration & jam.
+* [Frettle](https://frettle.gruvw.com) [Github](https://github.com/gruvw/frettle) ⭐ 34 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-26 - Chords and scales visualizer for guitar, bass, ukulele, mandolin, banjo and piano. Includes capo-relative notes, alternate tunings, and a built-in tuner and metronome.
 * [synflow](https://synflow.org) [Github](https://github.com/k1ln/synflow) ⭐ 15 | 🐛 7 | 🌐 TypeScript | 📅 2026-10-05 - a browser based modular synth flow engine. With all Web Audio API nodes and more with Worklets (like Vocoder, Reverb, etc. ). With sophisticated Flow automation.
 * [Key Kalimba](https://keykalimba.netlify.app/) [Github](https://github.com/jonashuberts/KeyKalimba) ⭐ 11 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-20 - Interactive 17-key Kalimba trainer, falling notes visualizer, and real-time tuner with pitch detection.
 * [dsssp-demo](https://github.com/NumberOneBot/dsssp-demo) ⭐ 7 | 🐛 0 | 🌐 TypeScript | 📅 2026-08-12 - WebAudio music player with 7-bands EQ and filter presets.
+* [Stackapella](https://stackapella.com/) [Github](https://github.com/Stackapella/stackapella) ⭐ 6 | 🐛 0 | 🌐 PHP | 📅 2026-11-30 - Learn harmony one part at a time and stack your own voice into a cappella arrangements, with live pitch detection in the browser. Also 17 free browser tools such as a tuner, drone and pitch pipe.
+* [Friendship Mixtape](https://friendship-mixtape.vercel.app/) [Github](https://github.com/Maryam593/friendship-mixtape) ⭐ 3 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-18 - Turns two names into a birthday song with oscillators, chords, reverb and a formant-synthesized singing voice, plus a downloadable video card.
 * [Molgav](https://github.com/surikov/molgav) ⭐ 2 | 🐛 0 | 🌐 JavaScript | 📅 2016-01-19 - Musical Step Sequencer for melodies exchange.
+* [FretMaster Studio](https://github.com/srain0626/fretmaster-studio) ⭐ 2 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-28 - Open-source electric guitar learning studio using an AudioWorklet YIN pitch tracker and Web Audio synth backing tracks for real-time feedback.
 * [Ocarina Simulator](https://github.com/zengm32343/ocarina-simulator) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-14 - A playable 3D ocarina with sampled and synthesized voices, breath-controlled dynamics from the microphone and song recognition. [Live demo](https://ootguide.com/ocarina/).
+* [Sound × AI](https://sound-x-ai.vercel.app) [Github](https://github.com/TangeniI/sound-x-ai) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-26 - Techno groove machine that plays recordings of real drum machines through a custom Web Audio engine, with offline export to WAV, AIFF and FLAC, stems, MIDI and Ableton Live sets, plus Web MIDI out with clock.
 * [web-audio-beat-detector](https://github.com/meerasndr/sample-golang-app) ⭐ 0 | 🐛 0 | 📅 2022-01-06 - a beat detection utility which is using the Web Audio API
+* [Tonecap](https://stanczykwyatt.github.io/tonecap/) [Github](https://github.com/stanczykwyatt/tonecap) ⭐ 0 | 🐛 0 | 🌐 Swift | 📅 2026-11-03 - Mechanical keyboard sound designer that synthesizes every sound in Web Audio, with no recordings: presets, A/B comparison, WAV export and shareable links.
 * [X Sound](https://xsound.app/) - Multi Sound Application that uses XSound.js.
 * [GridSound](https://gridsound.github.io) - A work-in-progress DAW (Digital Audio Workstation).
 * [Learning Music](https://learningmusic.ableton.com/) - Learn the basics of music making.
@@ -118,6 +128,7 @@ Please raise a [Pull-Request](https://github.com/notthetup/awesome-webaudio/pull
 * [Klaviero](https://klaviero.com/) - Falling-notes piano game for MIDI keyboards, built on Web MIDI and Web Audio (Tone.js), with in-browser audio to MIDI.
 * [psoup noise machine](https://psoup.art/machine/?utm_source=awesomewebaudio) - Free generative noise machine in the browser: brown, pink and white noise computed live with the Web Audio API, tuned by the moon and the day's earthquakes.
 * [seance](https://hexenwerkzeug.com/tools/seance) - Sample workbench on the Web Audio API: spectrogram, drum stem separation, hit-based slicing and BS.1770-4 loudness, all in the browser.
+* [Guitaroke](https://guitaroke.app/) - Guitar amp simulator, pedalboard and tuner in a browser tab, with cabinet impulse responses loaded from WAV. Takes the guitar out of a song so you can play along.
 
 ## Resources
 
@@ -127,6 +138,7 @@ Please raise a [Pull-Request](https://github.com/notthetup/awesome-webaudio/pull
 * [Web Audio Basics](https://github.com/kylestetz/Web-Audio-Basics) ⭐ 120 | 🐛 0 | 🌐 CSS | 📅 2015-08-02 - A growing set of light code samples with CodePen links for each.
 * [audio-katas](https://github.com/survivejs/audio-katas) ⭐ 64 | 🐛 0 | 🌐 TypeScript | 📅 2024-09-02 - A collection of self-guided katas during which you will build a DAW of your own while getting exposed to the key Web Audio APIs.
 * [Percussion Synthesis Using Web Audio](https://github.com/irritant/WAC-2016-Tutorial) ⭐ 37 | 🐛 0 | 🌐 JavaScript | 📅 2016-09-25 - This tutorial will introduce the basics of web audio programming by writing code to synthesize simple percussion sounds (from WAC2016).
+* [endless-loop-music](https://github.com/JonasJoe233/endless-loop-music) ⭐ 3 | 🐛 0 | 🌐 HTML | 📅 2026-11-30 - How Balatro keeps a short loop from sounding like a loop, rebuilt in Web Audio from the game's source, with a pointer pitch-bend demo and a zero-dependency module. [Live demo](https://jonasjoe233.github.io/endless-loop-music/demos/balatro.html).
 * [Web Audio API Understandable Reference](https://web-audio-api.firebaseapp.com/) - A reference that aims to be easy to understand for those who know some JavaScript and basic audio principles.
 * [The Web Audio API: What Is It?](https://code.tutsplus.com/tutorials/the-web-audio-api-what-is-it--cms-23735) - Intro to WebAudio.
 * [Web Audio Perf](https://padenot.github.io/web-audio-perf/) - Performance of various AudioNodes and strategies for efficient resource usage (from WAC2016).
@@ -151,7 +163,7 @@ Please raise a [Pull-Request](https://github.com/notthetup/awesome-webaudio/pull
 
 Projects without activity since January 2019 or officially dead.
 
-* [Recorderjs](https://github.com/mattdiamond/Recorderjs) ⭐ 4,232 | 🐛 153 | 🌐 JavaScript | 📅 2023-09-13 - A plugin for recording/exporting the output of Web Audio API nodes.
+* [Recorderjs](https://github.com/mattdiamond/Recorderjs) ⭐ 4,231 | 🐛 153 | 🌐 JavaScript | 📅 2023-09-13 - A plugin for recording/exporting the output of Web Audio API nodes.
 * [Pizzicato](https://github.com/alemangui/pizzicato) ⭐ 1,710 | 🐛 78 | 🌐 JavaScript | 📅 2025-07-09 - A library that aims to simplify the creation and manipulation sounds in the browser.
 * [Band.js](https://github.com/meenie/band.js/) ⭐ 1,187 | 🐛 12 | 🌐 TypeScript | 📅 2025-05-23 An interface for the Web Audio API that supports rhythms, multiple instruments, repeating sections, and complex time signatures.
 * [audiolet](https://github.com/oampo/Audiolet) ⭐ 892 | 🐛 25 | 🌐 JavaScript | 📅 2016-06-10 - A JavaScript library for real-time audio synthesis and composition from within the browser.
@@ -188,4 +200,4 @@ To the extent possible under law, [Chinmay Pendharkar](https://chinmay.audio/) h
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._

@@ -21,7 +21,7 @@
                 "open_issues": 53,
                 "owner": "Tonejs",
                 "repo": "Tone.js",
-                "stars": 14982,
+                "stars": 14996,
                 "topics": [
                   "javascript",
                   "music",
@@ -50,7 +50,7 @@
                 "open_issues": 7,
                 "owner": "GoogleChrome",
                 "repo": "omnitone",
-                "stars": 920,
+                "stars": 919,
                 "topics": [
                   "ambisonics",
                   "hrtf",
@@ -72,8 +72,8 @@
                 "id": 823563404,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-11-28T23:19:41Z",
-                "open_issues": 29,
+                "last_commit": "2026-11-30T16:52:42Z",
+                "open_issues": 28,
                 "owner": "software-mansion",
                 "repo": "react-native-audio-api",
                 "stars": 864,
@@ -168,7 +168,7 @@
                 "open_issues": 419,
                 "owner": "goldfire",
                 "repo": "howler.js",
-                "stars": 25470,
+                "stars": 25473,
                 "topics": [
                   "audio",
                   "audio-library",
@@ -198,7 +198,7 @@
                 "open_issues": 11,
                 "owner": "katspaugh",
                 "repo": "wavesurfer.js",
-                "stars": 10486,
+                "stars": 10487,
                 "topics": [
                   "audio",
                   "javascript",
@@ -304,7 +304,7 @@
                 "open_issues": 71,
                 "owner": "meyda",
                 "repo": "meyda",
-                "stars": 1672,
+                "stars": 1673,
                 "topics": [
                   "audio-features",
                   "feature-extraction",
@@ -412,6 +412,48 @@
                 ]
               },
               "first_seen": "2026-08-28T19:23:21.115Z"
+            },
+            {
+              "node_type": "item",
+              "title": "realtime-bpm-analyzer",
+              "description": "BPM detection in an AudioWorklet, live from a microphone or stream, or offline from a file.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Tempo (BPM) detection for the browser with the Web Audio API: files, streams, the microphone or any audio node, live as the audio plays. Also runs in Node, Bun and Deno, from a CLI and an MCP server, and in Python and Java. TypeScript, zero dependencies.",
+                "homepage": "https://www.realtime-bpm-analyzer.com",
+                "id": 123968176,
+                "language": "TypeScript",
+                "license": "Apache-2.0",
+                "last_commit": "2026-11-30T18:02:11Z",
+                "open_issues": 14,
+                "owner": "dlepaux",
+                "repo": "realtime-bpm-analyzer",
+                "stars": 338,
+                "topics": [
+                  "analyzer",
+                  "audio",
+                  "audio-analysis",
+                  "audiobuffer",
+                  "audiocontext",
+                  "audionode",
+                  "audioworklet",
+                  "beat-detection",
+                  "bpm",
+                  "bpm-detection",
+                  "javascript",
+                  "microphone",
+                  "music-information-retrieval",
+                  "realtime",
+                  "realtime-bpm",
+                  "stream",
+                  "tempo",
+                  "typescript",
+                  "web-audio",
+                  "web-audio-api"
+                ]
+              },
+              "first_seen": "2026-11-30T20:08:16.626Z"
             },
             {
               "node_type": "item",
@@ -909,8 +951,8 @@
                 "id": 8150190,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-29T00:12:20Z",
-                "open_issues": 135,
+                "last_commit": "2026-11-30T19:37:46Z",
+                "open_issues": 133,
                 "owner": "naomiaro",
                 "repo": "waveform-playlist",
                 "stars": 1699,
@@ -950,7 +992,7 @@
                 "open_issues": 32,
                 "owner": "steffest",
                 "repo": "BassoonTracker",
-                "stars": 1173,
+                "stars": 1172,
                 "topics": [
                   "amiga",
                   "fasttracker",
@@ -1028,6 +1070,48 @@
             },
             {
               "node_type": "item",
+              "title": "Toaster",
+              "description": "Github - Listens to whatever's playing and writes it out as live Strudel code (kick, hats, bass, chords) with audio-reactive visuals behind it, all in the browser. Also on Windows and macOS.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Hears whatever's playing and writes it out as live Strudel code, with visuals that move to it. The app can also rebuild a song as code from its own sounds. Free in your browser or as an app.",
+                "homepage": "https://toaster.locust.lol",
+                "id": 1422602820,
+                "language": "JavaScript",
+                "license": "MIT",
+                "last_commit": "2026-11-28T17:01:17Z",
+                "open_issues": 4,
+                "owner": "StopBanning",
+                "repo": "toaster",
+                "stars": 176,
+                "topics": [
+                  "audio-visualizer",
+                  "beat-detection",
+                  "creative-coding",
+                  "electron",
+                  "generative-art",
+                  "internet-radio",
+                  "live-coding",
+                  "livecoding",
+                  "midi",
+                  "music-transcription",
+                  "music-visualizer",
+                  "pixel-art",
+                  "rhythm-game",
+                  "spotify",
+                  "stem-separation",
+                  "strudel",
+                  "tidalcycles",
+                  "visualizer",
+                  "web-audio-api",
+                  "webgl"
+                ]
+              },
+              "first_seen": "2026-11-30T20:08:16.626Z"
+            },
+            {
+              "node_type": "item",
               "title": "Binary Synth",
               "description": "A web-synthesizer that generates sound from the binary code of any files.",
               "children": [],
@@ -1083,6 +1167,39 @@
                 ]
               },
               "first_seen": "2026-08-28T19:23:21.115Z"
+            },
+            {
+              "node_type": "item",
+              "title": "AudioLens",
+              "description": "VS Code audio viewer with Web Audio playback, per-channel waveforms, spectrograms, and selection analysis.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Audio inspection & analysis extension for Visual Studio Code",
+                "homepage": "https://marketplace.visualstudio.com/items?itemName=simzhou.audiolens",
+                "id": 1238719355,
+                "language": "TypeScript",
+                "license": "Apache-2.0",
+                "last_commit": "2026-11-24T11:58:01Z",
+                "open_issues": 5,
+                "owner": "SimZhou",
+                "repo": "vscode-audiolens",
+                "stars": 79,
+                "topics": [
+                  "audio",
+                  "audio-analysis",
+                  "audio-processing",
+                  "kaldi",
+                  "pcm",
+                  "remote-development",
+                  "spectrogram",
+                  "speech-processing",
+                  "vscode",
+                  "vscode-extension",
+                  "waveform"
+                ]
+              },
+              "first_seen": "2026-11-30T20:08:16.626Z"
             },
             {
               "node_type": "item",
@@ -1206,6 +1323,42 @@
             },
             {
               "node_type": "item",
+              "title": "Frettle",
+              "description": "Github - Chords and scales visualizer for guitar, bass, ukulele, mandolin, banjo and piano. Includes capo-relative notes, alternate tunings, and a built-in tuner and metronome.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "A chord and scale visualizer web app",
+                "homepage": "https://frettle.gruvw.com/",
+                "id": 1440290400,
+                "language": "JavaScript",
+                "license": "AGPL-3.0",
+                "last_commit": "2026-11-26T14:45:22Z",
+                "open_issues": 0,
+                "owner": "gruvw",
+                "repo": "frettle",
+                "stars": 34,
+                "topics": [
+                  "banjo",
+                  "bass",
+                  "fretboard",
+                  "guitar",
+                  "instrument",
+                  "mandola",
+                  "mandolin",
+                  "music",
+                  "music-theory",
+                  "piano",
+                  "piano-keyboard",
+                  "pwa",
+                  "tuning",
+                  "ukulele"
+                ]
+              },
+              "first_seen": "2026-11-30T20:08:16.626Z"
+            },
+            {
+              "node_type": "item",
               "title": "synflow",
               "description": "Github - a browser based modular synth flow engine. With all Web Audio API nodes and more with Worklets (like Vocoder, Reverb, etc. ). With sophisticated Flow automation.",
               "children": [],
@@ -1297,6 +1450,73 @@
             },
             {
               "node_type": "item",
+              "title": "Stackapella",
+              "description": "Github - Learn harmony one part at a time and stack your own voice into a cappella arrangements, with live pitch detection in the browser. Also 17 free browser tools such as a tuner, drone and pitch pipe.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Learn harmony and stack your own voice in the browser. Laravel, Vue (no npm) and Web Audio.",
+                "homepage": "https://stackapella.com/?ref=github",
+                "id": 1438927339,
+                "language": "PHP",
+                "license": "NOASSERTION",
+                "last_commit": "2026-11-30T17:10:26Z",
+                "open_issues": 0,
+                "owner": "Stackapella",
+                "repo": "stackapella",
+                "stars": 6,
+                "topics": [
+                  "a-cappella",
+                  "audioworklet",
+                  "choir",
+                  "harmony",
+                  "laravel",
+                  "music-education",
+                  "pwa",
+                  "self-hosted",
+                  "singing",
+                  "vue",
+                  "web-audio"
+                ]
+              },
+              "first_seen": "2026-11-30T20:08:16.626Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Friendship Mixtape",
+              "description": "Github - Turns two names into a birthday song with oscillators, chords, reverb and a formant-synthesized singing voice, plus a downloadable video card.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "A cute doodle-style birthday mixtape that turns two names into a song 💗",
+                "homepage": "https://friendship-mixtape.vercel.app",
+                "id": 1455466793,
+                "language": "JavaScript",
+                "license": "Apache-2.0",
+                "last_commit": "2026-11-18T09:06:37Z",
+                "open_issues": 0,
+                "owner": "Maryam593",
+                "repo": "friendship-mixtape",
+                "stars": 3,
+                "topics": [
+                  "birthday",
+                  "canvas",
+                  "css",
+                  "doodle",
+                  "friendship",
+                  "friendship-mixtape",
+                  "html",
+                  "javascript",
+                  "mixtape",
+                  "music-generator",
+                  "pixel-art",
+                  "web-audio-api"
+                ]
+              },
+              "first_seen": "2026-11-30T20:08:16.626Z"
+            },
+            {
+              "node_type": "item",
               "title": "Molgav",
               "description": "Musical Step Sequencer for melodies exchange.",
               "children": [],
@@ -1315,6 +1535,27 @@
                 "topics": []
               },
               "first_seen": "2026-08-28T19:23:21.115Z"
+            },
+            {
+              "node_type": "item",
+              "title": "FretMaster Studio",
+              "description": "Open-source electric guitar learning studio using an AudioWorklet YIN pitch tracker and Web Audio synth backing tracks for real-time feedback.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Interactive electric guitar learning studio with 39-lesson curriculum, AudioWorklet YIN DSP, and Remotion explainer animations",
+                "homepage": "https://fretmasterstudio.seltum.xyz",
+                "id": 1466676722,
+                "language": "TypeScript",
+                "license": "GPL-3.0",
+                "last_commit": "2026-11-28T19:18:02Z",
+                "open_issues": 4,
+                "owner": "srain0626",
+                "repo": "fretmaster-studio",
+                "stars": 2,
+                "topics": []
+              },
+              "first_seen": "2026-11-30T20:08:16.626Z"
             },
             {
               "node_type": "item",
@@ -1347,6 +1588,48 @@
             },
             {
               "node_type": "item",
+              "title": "Sound × AI",
+              "description": "Github - Techno groove machine that plays recordings of real drum machines through a custom Web Audio engine, with offline export to WAV, AIFF and FLAC, stems, MIDI and Ableton Live sets, plus Web MIDI out with clock.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "A free techno groove machine in your browser. Write a groove, then take the loop, stems, MIDI or a whole Ableton Live 12 set into your DAW. Real drum machines and rooms, no signup.",
+                "homepage": "https://sound-x-ai.vercel.app",
+                "id": 1202022124,
+                "language": "TypeScript",
+                "license": "NOASSERTION",
+                "last_commit": "2026-11-26T12:15:58Z",
+                "open_issues": 0,
+                "owner": "TangeniI",
+                "repo": "sound-x-ai",
+                "stars": 1,
+                "topics": [
+                  "ableton",
+                  "ableton-live",
+                  "beat-maker",
+                  "daw",
+                  "dj",
+                  "drum-machine",
+                  "generative-music",
+                  "groovebox",
+                  "loops",
+                  "midi",
+                  "music-generation",
+                  "music-production",
+                  "sequencer",
+                  "stems",
+                  "step-sequencer",
+                  "techno",
+                  "typescript",
+                  "web-audio",
+                  "web-audio-api",
+                  "webaudio"
+                ]
+              },
+              "first_seen": "2026-11-30T20:08:16.626Z"
+            },
+            {
+              "node_type": "item",
               "title": "web-audio-beat-detector",
               "description": "a beat detection utility which is using the Web Audio API",
               "children": [],
@@ -1365,6 +1648,48 @@
                 "topics": []
               },
               "first_seen": "2026-08-28T19:23:21.115Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Tonecap",
+              "description": "Github - Mechanical keyboard sound designer that synthesizes every sound in Web Audio, with no recordings: presets, A/B comparison, WAV export and shareable links.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Design your keyboard's sound. Mechanical keyboard sounds made from numbers, no recordings: a web playground with shareable links, A/B and WAV export, and a Mac menu bar app that plays your sound as you type. No internet access.",
+                "homepage": "https://stanczykwyatt.github.io/tonecap/",
+                "id": 1443915007,
+                "language": "Swift",
+                "license": "MIT",
+                "last_commit": "2026-11-03T08:15:37Z",
+                "open_issues": 0,
+                "owner": "stanczykwyatt",
+                "repo": "tonecap",
+                "stars": 0,
+                "topics": [
+                  "audio",
+                  "javascript",
+                  "keyboard",
+                  "keyboard-sounds",
+                  "macos",
+                  "mechanical-keyboard",
+                  "mechvibes-alternative",
+                  "menu-bar",
+                  "menubar-app",
+                  "open-source",
+                  "privacy",
+                  "sound-design",
+                  "sound-synthesis",
+                  "swift",
+                  "swiftui",
+                  "synthesizer",
+                  "thock",
+                  "typing-sounds",
+                  "wav",
+                  "web-audio"
+                ]
+              },
+              "first_seen": "2026-11-30T20:08:16.626Z"
             }
           ],
           "description": null,
@@ -1462,6 +1787,34 @@
                 "topics": []
               },
               "first_seen": "2026-08-28T19:23:21.115Z"
+            },
+            {
+              "node_type": "item",
+              "title": "endless-loop-music",
+              "description": "How Balatro keeps a short loop from sounding like a loop, rebuilt in Web Audio from the game's source, with a pointer pitch-bend demo and a zero-dependency module. Live demo.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Why Balatro's music never feels like a loop: the mechanism rebuilt from the source in Web Audio, plus a zero-dependency module for homepage music that bends with your mouse.",
+                "homepage": "https://jonasjoe233.github.io/endless-loop-music/",
+                "id": 1468575631,
+                "language": "HTML",
+                "license": "MIT",
+                "last_commit": "2026-11-30T07:08:11Z",
+                "open_issues": 0,
+                "owner": "JonasJoe233",
+                "repo": "endless-loop-music",
+                "stars": 3,
+                "topics": [
+                  "balatro",
+                  "creative-coding",
+                  "generative-music",
+                  "javascript",
+                  "personal-website",
+                  "web-audio"
+                ]
+              },
+              "first_seen": "2026-11-30T20:08:16.626Z"
             }
           ],
           "description": null,
@@ -1490,7 +1843,7 @@
             "open_issues": 153,
             "owner": "mattdiamond",
             "repo": "Recorderjs",
-            "stars": 4232,
+            "stars": 4231,
             "topics": []
           },
           "first_seen": "2026-08-28T19:23:21.115Z"
@@ -2068,7 +2421,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T16:09:42.705Z",
+    "last_updated": "2026-11-30T20:08:16.626Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome WebAudio packages and resources.",
@@ -2076,11 +2429,11 @@
       "id": 43116480,
       "language": null,
       "license": null,
-      "last_commit": "2026-10-26T08:37:45Z",
-      "open_issues": 49,
+      "last_commit": "2026-11-30T08:04:24Z",
+      "open_issues": 14,
       "owner": "notthetup",
       "repo": "awesome-webaudio",
-      "stars": 1408,
+      "stars": 1409,
       "topics": [
         "audio",
         "awesome",
@@ -2090,7 +2443,7 @@
         "webaudio"
       ]
     },
-    "original_repository_sha": "12ac1ad452301fc20bb6747ea3fbfcfd74ff6bcc",
+    "original_repository_sha": "0d789fc5504f2f5314f40c9d8626b344b53eb5da",
     "enhanced_repository": "enhansome/enhansome-webaudio",
     "enhanced_repository_description": null,
     "title": "Awesome WebAudio with stars"
